@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+  --font-family: "Public Sans", sans-serif;
+  --second-family: "Ibarra Real Nova", sans-serif;
+  --third-family: "PublicSans", sans-serif;
+  --font3: "Karla", sans-serif;
+}
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 165px;
+}
+nav{
+    padding: 64px 0 54px;
+}
+.nav__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav__wrapper ul{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 42px;
+list-style: none;
+}
+.nav__wrapper li{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+letter-spacing: 0.17em;
+text-transform: uppercase;
+color: #5fb4a2;
+}
+header img{
+width: 1110px;
+height: 500px;
+margin-top: 94px;
+margin-bottom: 115px;
+}
+.s1__wrapper{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 150px;
+}
+.s1__wrapper img{
+width: 635px;
+height: 400px;
+margin-bottom: 32px;
+}
+.s1__left h1{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 105%;
+letter-spacing: -0.01em;
+color: #33323d;
+margin-top: 48px;
+margin-bottom: 29px;
+}
+.s1__left hr{
+    width: 350px;
+height: 1px;
+background: #33323d;
+opacity: 0.15;
+}
+.s1__left p{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 200%;
+color: #33323d;
+opacity: 0.8;
+margin-bottom: 23px;
+}
+.s1__left h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 16px;
+line-height: 187%;
+color: #5fb4a2;
+margin-top: 23px;
+margin-bottom: 16px;
+}
+.s1__left button{
+    width: 178px;
+height: 48px;
+background: transparent;
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+letter-spacing: 0.17em;
+text-transform: uppercase;
+color: #33323d;
+margin-top: 32px;
+margin-bottom: 48px;
+}
+.s1__right h1{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 32px;
+line-height: 131%;
+letter-spacing: -0.01em;
+color: #33323d;
+margin-bottom: 28px;
+}
+.s1__right p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 200%;
+color: #33323d;
+opacity: 0.8;
+margin-bottom: 40px;
+}
+.s1__right img{
+width: 635px;
+height: 400px;
+box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+background: #ffefec;
+}
+.s2 hr{
+width: 1110px;
+height: 1px;
+background: #33323d;
+opacity: 0.15;
+}
+.s2__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.s2__wrapper hr{
+width: 1px;
+height: 130px;
+background: #33323d;
+opacity: 0.15;
+}
+.s2__wrapper h1{
+    font-family: var(--second-family);
+font-weight: 400;
+font-size: 32px;
+line-height: 112%;
+letter-spacing: -0.01em;
+color: #33323d;
+}
+.s1__right p{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 200%;
+color: #33323d;
+opacity: 0.8;
+margin-bottom: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.footer__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 149px;
+}
+.footer__wrapper h1{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 105%;
+letter-spacing: -0.01em;
+color: #33323d;
+}
+.footer__wrapper hr{
+    width: 534px;
+height: 1px;
+background: #33323d;
+opacity: 0.15;
+}
+.footer__wrapper button{
+    width: 162px;
+height: 48px;
+background: transparent;
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+letter-spacing: 0.17em;
+text-transform: uppercase;
+color: #33323d;
+}
+.footer__2{
+    background: #33323d;
+    padding: 33px;
+}
+.footer__card{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    gap: 48px;
+}
+.footer__card ul{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    list-style: none;
+}
+.footer__card li{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+letter-spacing: 0.17em;
+text-transform: uppercase;
+color: #fff;
+}
